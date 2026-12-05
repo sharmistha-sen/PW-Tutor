@@ -362,7 +362,7 @@ export default function HomePage() {
                 <li>1. Initial low and high indices</li>
                 <li>2. Each mid index and Array[mid] value inspected</li>
                 <li>3. How low or high updates after each comparison</li>
-                <li>4. Final index where target 31 is found</li>
+                <li>4. Final index where target {question.target} is found</li>
                 <li>5. Total number of middle elements inspected</li>
               </ul>
             </div>
